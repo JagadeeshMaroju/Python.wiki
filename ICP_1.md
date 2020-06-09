@@ -25,10 +25,15 @@ num1 = input('enter first number for additon:')
 num2 = input('enter second number for additon:')
 
 try:
+
  fNum = int(num1)
+
  sNum = int(num2)
+
  print('sum is :' + str(fNum + sNum))
+
 except ValueError:
+
  print('Please enter an integer')
 
 ### Question 3:
@@ -38,6 +43,7 @@ Solution steps:
 1. Taken input sentence from user and used replace method to replace the occurrence of "python" with "pythons"
 
 inputString = input('enter a sentense:')
+
 print(inputString.replace('python','pythons'))
 
 ![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_1/Documentation/Screenshot.png)
