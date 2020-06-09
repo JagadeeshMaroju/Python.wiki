@@ -1,8 +1,8 @@
 ### Introduction:
 
-Title : Basics of Python
+### Title : Basics of Python
 
-Question 1:
+### Question 1:
 Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant          string and print it.
 
 Solution steps:
@@ -11,7 +11,7 @@ Solution steps:
     strValue = input('enter string:')
 print(strValue.replace(strValue[0:3],"")[::-1])
 
-Question 2:
+### Question 2:
 –Take two numbers from user and perform arithmetic operations on them.
 
 Solution steps:
@@ -29,7 +29,7 @@ try:
 except ValueError:
  print('Please enter an integer')
 
-Question 3:
+### Question 3:
  Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex
 
 Solution steps:
