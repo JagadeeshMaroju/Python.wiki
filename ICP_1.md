@@ -9,6 +9,7 @@ Solution steps:
 1. replaced first three characters of a input string using indexes values and then reversed it.
 
     strValue = input('enter string:')
+
 print(strValue.replace(strValue[0:3],"")[::-1])
 
 ### Question 2:
@@ -20,6 +21,7 @@ Solution steps:
 3. Handled exception if user enters any other character apart from integer, console shows a message saying enter only integer.
 
 num1 = input('enter first number for additon:')
+
 num2 = input('enter second number for additon:')
 
 try:
