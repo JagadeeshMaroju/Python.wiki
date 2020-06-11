@@ -29,6 +29,7 @@ Write a python program to find the wordcountin a file for each line and thenprin
 1. Read input file using open method in read mode.
 1. Get the contents of the file into a string.
 1. Split the string and using Counter in collections get the count of each word.
+1. Create file with the content of count of words.
 
 ![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_2/Documentation/Problem%203.PNG)
 
