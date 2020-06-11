@@ -10,7 +10,7 @@ Write a program, which reads weights (lbs.) of Nstudents into a list and convert
 1. Loop through each weight and convert it into kilograms.
 1. Put all the converted weights into another list.
 
-![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_2/Documentation/Problem%201.PNG)
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_2/Documentation/Problem1.PNG)
 
 ### Question 2:
 Write a program that returns every other char of a given string starting with first using a function named “string_alternative”
