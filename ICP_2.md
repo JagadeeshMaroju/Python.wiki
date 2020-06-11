@@ -21,3 +21,10 @@ Write a program that returns every other char of a given string starting with fi
 ### Question 3:
 Write a python program to find the wordcountin a file for each line and thenprint the output.Finally store the output back to the file.
 
+### Solution steps:
+1. Read input file using open method in read mode.
+1. Get the contents of the file into a string.
+1. Split the string and using Counter in collections get the count of each word.
+
+
+Output:
