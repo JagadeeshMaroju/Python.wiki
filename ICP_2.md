@@ -31,5 +31,5 @@ Write a python program to find the wordcountin a file for each line and thenprin
 1. Split the string and using Counter in collections get the count of each word.
 1. Create file with the content of count of words.
 
-![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_2/Documentation/Problem%203.PNG)
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_2/Documentation/Problem%203%20screenshot.PNG)
 
