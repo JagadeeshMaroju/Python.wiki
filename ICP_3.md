@@ -13,6 +13,10 @@ Solution Steps:
 
 1. created objects for Employee and FullTime_Employee class and called the methods to get the desired results.
 
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_3/Documentation/Oops%20code%201.PNG)
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_3/Documentation/Oops%20Output.PNG)
+
 ### Question 2
 Web scraping of wiki page
 
@@ -21,6 +25,8 @@ Solution steps:
 1. Got the title of the page with the id associated to the heading in the page.
 1. To find out links, looped through each of the a tag in the page and got href tag stored them in a file.
 
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_3/Documentation/scrap%20output.PNG)
+
 ### Question 3
 Numpy
 
@@ -28,3 +34,5 @@ Solution steps:
 1. Created a random array with float values and with the size of 20
 1. Using reshape method created a two dimensional array 4 by 5
 1. Using max function of numpy, replaced the max values of each row of a reshape array with 0.
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_3/Documentation/Numpy%20Output.PNG)
