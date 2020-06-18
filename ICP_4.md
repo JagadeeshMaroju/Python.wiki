@@ -5,10 +5,10 @@ This ICP is about implementation of SVM and Navy Bayes algorithms.
 find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.
 
 ### Solution steps:
-### Created dataframes for the test and trained data files.
-### Created X_Train and Y_Train data frames for the model to fit and train into it.
-### Created SVC object and placed X_Train and Y_Train to train the model.
-### Found the correlation between two columns survived and sex.
+1. Created dataframes for the test and trained data files.
+1. Created X_Train and Y_Train data frames for the model to fit and train into it.
+1. Created SVC object and placed X_Train and Y_Train to train the model.
+1. Found the correlation between two columns survived and sex.
 
 ![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_4/Documentation/Output%201.PNG)
 
