@@ -11,6 +11,9 @@ Delete all the outlierdata for the GarageArea field (for the same data set in th
 1. Now removed outlier data considering garage area with less than 1000 and greater than 400 and SalePrice less than 500000 and created new dataframe.
 1. Plotted scatter plot with the newly created data frame after removing outlier data.
 
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_5/Documentation/Ouput%201.PNG)
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_5/Documentation/Ouput%202.PNG)
 
 ### Question 2:
 Create Multiple Regression for the “wine quality” dataset. In this data set “quality” is the target label.Evaluate the model using RMSE and R2 score.
@@ -26,3 +29,5 @@ You need to delete the null values in the data set and You need to find the top 
 1. Splitted the data as train and test data.
 1. Trained the model with the train data.
 1. Found R2 score and RMSE score.
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_5/Documentation/Output%203.PNG)
