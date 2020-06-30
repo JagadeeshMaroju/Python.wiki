@@ -13,6 +13,7 @@ This ICP is about usage of Basic NLP techniques like unigram, bigram, trigram, t
 1. Found predicated data with the test data.
 1. Calculated accuracy score
 
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/1a.PNG)
 
 ### b) Change the tfidfvectorizer to use bigram
 
@@ -32,6 +33,8 @@ This ICP is about usage of Basic NLP techniques like unigram, bigram, trigram, t
 1. Found predicated score on the test data
 1. Calculated score.
 
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/1bc.PNG)
+
 ### Question 2:
 Extract google wiki page content to a text file using BeautifulSoup
 
@@ -45,6 +48,7 @@ Save the wiki page content into a text file
 
 Created a file called 'input.txt' and written the content of the wiki page got from 2nd question into it.
 
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/2.PNG)
 
 ### Question 4:
 Apply different word algorithms on the created file input.txt
@@ -57,3 +61,22 @@ Apply different word algorithms on the created file input.txt
 1. Applied Lemmatization on the tokenized content.
 1. Applied ngrams with count 3 on the tokenized content.
 1. Applied Name Entity Recognization.
+
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/4a.PNG)
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/4a1.PNG)
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/4b.PNG)
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/4c1.PNG)
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/4c2.PNG)
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/4c3.PNG)
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/4d.PNG)
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/4e.PNG)
+
+![](https://github.com/JagadeeshMaroju/Python/blob/master/ICP_7/Documentation/4f.PNG)
