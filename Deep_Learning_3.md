@@ -35,7 +35,7 @@ Apply the code on 20_newsgroup data set we worked in the previous classes
 ![](https://github.com/JagadeeshMaroju/Python/blob/master/Deep_Learning_3/Documentation/3rd%20Question%20output.PNG)
 
 
-###Bonus question 1:
+### Bonus question 1:
 Plot the loss and accuracy using history object
 
 ### Solution:
