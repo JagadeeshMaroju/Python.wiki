@@ -46,7 +46,7 @@ plot loss and accuracy using the history object.
 1. For loss, take loss and loss values using the history object from given code to plot object.
 1. Plotted graph for both loss and accuracy.
 
-![](![](https://github.com/JagadeeshMaroju/Python/blob/master/Deep_Learning_6/Documentation/1-Accuracy.PNG))
+![](https://github.com/JagadeeshMaroju/Python/blob/master/Deep_Learning_6/Documentation/1-Accuracy.PNG))
 
 ![](https://github.com/JagadeeshMaroju/Python/blob/master/Deep_Learning_6/Documentation/2-accuracy.PNG)
 
